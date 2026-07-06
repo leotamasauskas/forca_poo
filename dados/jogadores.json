@@ -1,0 +1,21 @@
+{
+    "leonardo": {
+        "nome": "Leonardo",
+        "vitorias": 1,
+        "derrotas": 0,
+        "pontuacao_total": 100,
+        "historico": [
+            "Vitória"
+        ]
+    },
+    "leo": {
+        "nome": "leo",
+        "vitorias": 1,
+        "derrotas": 1,
+        "pontuacao_total": 100,
+        "historico": [
+            "Derrota",
+            "Vitória"
+        ]
+    }
+}
